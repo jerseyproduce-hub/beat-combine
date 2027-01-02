@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vote — Jersey Produce Show</title>
+    <meta name="description" content="Cast your vote in the Jersey Produce Show." />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Jersey Produce Show</h1>
+      <p class="tagline">Cast your vote</p>
+    </header>
+
+    <main id="app">
+      <p class="status" id="status" role="status" aria-live="polite">Loading entries…</p>
+
+      <section id="entries" class="grid" aria-label="Entries to vote on" hidden></section>
+
+      <section id="results" class="results" aria-label="Results" hidden>
+        <h2>Results</h2>
+        <ol id="results-list"></ol>
+        <p class="total" id="total-votes"></p>
+      </section>
+
+      <section id="closed" class="notice" hidden>
+        <h2>Voting is closed</h2>
+        <p>Thanks to everyone who took part. Results will be announced by the show.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Jersey Produce Show · <a href="https://jerseyproduce.com">jerseyproduce.com</a></p>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
