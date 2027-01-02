@@ -12,7 +12,7 @@
     {
       "binding": "DB",
       "database_name": "vote-jerseyproduce",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "database_id": "7839278c-7dd8-4d61-88e9-f85aa4a7003b",
       "migrations_dir": "migrations"
     }
   ],
